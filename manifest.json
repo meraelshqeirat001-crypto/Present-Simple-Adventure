@@ -1,0 +1,19 @@
+{
+  "name": "Present Simple Adventure - Grade 4",
+  "short_name": "Grammar Adventure",
+  "description": "A fun Present Simple grammar game by Teacher Salam Alsahouri.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f7f5ff",
+  "theme_color": "#6c4ce6",
+  "icons": [
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

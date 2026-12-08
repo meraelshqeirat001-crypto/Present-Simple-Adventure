@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#6c4ce6"><meta name="description" content="Present Simple Adventure - a fun Grade 4 English grammar game by Teacher Salam Alsahouri.">
+<link rel="manifest" href="manifest.json"><link rel="icon" href="icons/icon.svg">
+<title>Present Simple Adventure | Grade 4</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar"><div class="brand"><span class="brand-icon">🚀</span><div><b>Present Simple</b><small>ADVENTURE</small></div></div><button id="langBtn" class="lang-btn" aria-label="Change language">العربية</button></header>
+<main>
+<section id="home" class="screen active">
+ <div class="hero"><div class="planet">🪐</div><div class="hero-copy"><span class="eyebrow" data-en="GRAMMAR QUEST • GRADE 4" data-ar="مغامرة القواعد • الصف الرابع">GRAMMAR QUEST • GRADE 4</span><h1 data-en="Present Simple<br>Adventure!" data-ar="مغامرة<br>المضارع البسيط!">Present Simple<br>Adventure!</h1><p data-en="Learn the rule, play fun challenges, and become a Grammar Champion!" data-ar="تعلّم القاعدة، والعب تحديات ممتعة، وكن بطل القواعد!">Learn the rule, play fun challenges, and become a Grammar Champion!</p><button class="primary" onclick="showScreen('learn')" data-en="Start Adventure →" data-ar="ابدأ المغامرة ←">Start Adventure →</button></div></div>
+ <div class="teacher-card"><span>👩‍🏫</span><div><small data-en="YOUR ENGLISH TEACHER" data-ar="معلمة اللغة الإنجليزية">YOUR ENGLISH TEACHER</small><b>Teacher Salam Alsahouri</b></div><span class="grade">⭐ Grade 4</span></div>
+ <h2 data-en="Choose your mission" data-ar="اختر مهمتك">Choose your mission</h2>
+ <div class="mission-grid">
+  <button class="mission" onclick="showScreen('learn')"><span>📚</span><b data-en="Learn the Rule" data-ar="تعلّم القاعدة">Learn the Rule</b><small data-en="Easy grammar guide" data-ar="شرح مبسط">Easy grammar guide</small></button>
+  <button class="mission" onclick="startQuiz('choose')"><span>🎯</span><b data-en="Pick the Answer" data-ar="اختر الإجابة">Pick the Answer</b><small data-en="Choose correctly" data-ar="اختر بشكل صحيح">Choose correctly</small></button>
+  <button class="mission" onclick="startQuiz('fill')"><span>✏️</span><b data-en="Fill the Gap" data-ar="أكمل الفراغ">Fill the Gap</b><small data-en="Complete the sentence" data-ar="أكمل الجملة">Complete the sentence</small></button>
+  <button class="mission" onclick="startQuiz('true')"><span>⚡</span><b data-en="True or False" data-ar="صح أم خطأ">True or False</b><small data-en="Test your knowledge" data-ar="اختبر معلوماتك">Test your knowledge</small></button>
+  <button class="mission" onclick="startQuiz('order')"><span>🧩</span><b data-en="Word Builder" data-ar="رتّب الكلمات">Word Builder</b><small data-en="Build a sentence" data-ar="كوّن جملة">Build a sentence</small></button>
+  <button class="mission final" onclick="startQuiz('boss')"><span>🏆</span><b data-en="Final Boss" data-ar="التحدي النهائي">Final Boss</b><small data-en="Become a champion!" data-ar="كن بطلاً!">Become a champion!</small></button>
+ </div>
+ <div class="score-strip"><span>⭐ <b id="homeStars">0</b> <small data-en="Stars earned" data-ar="نجومك">Stars earned</small></span><span>🏅 <b id="homeBest">0%</b> <small data-en="Best score" data-ar="أفضل نتيجة">Best score</small></span></div>
+</section>
+<section id="learn" class="screen">
+ <button class="back" onclick="showScreen('home')">← <span data-en="Home" data-ar="الرئيسية">Home</span></button>
+ <div class="section-head"><span>📖</span><div><h1 data-en="Learn the Rule" data-ar="تعلّم القاعدة">Learn the Rule</h1><p data-en="We use the Present Simple for habits and facts." data-ar="نستخدم المضارع البسيط للعادات والحقائق.">We use the Present Simple for habits and facts.</p></div></div>
+ <div class="rule-card"><h3 data-en="1. Positive sentences ✓" data-ar="١. الجمل المثبتة ✓">1. Positive sentences ✓</h3><p data-en="I / You / We / They + verb" data-ar="I / You / We / They + الفعل">I / You / We / They + verb</p><div class="example">I play football. ⚽</div><p data-en="He / She / It + verb + s / es" data-ar="He / She / It + الفعل + s / es">He / She / It + verb + s / es</p><div class="example">She plays tennis. 🎾</div></div>
+ <div class="rule-card"><h3 data-en="2. Negative sentences ✗" data-ar="٢. الجمل المنفية ✗">2. Negative sentences ✗</h3><p> I / You / We / They + <b>don't</b> + verb</p><div class="example">They don't like onions.</div><p>He / She / It + <b>doesn't</b> + verb</p><div class="example">He doesn't drink tea.</div></div>
+ <div class="rule-card"><h3 data-en="3. Questions ?" data-ar="٣. الأسئلة ؟">3. Questions ?</h3><p><b>Do</b> + I / you / we / they + verb?</p><div class="example">Do you like apples? 🍎</div><p><b>Does</b> + he / she / it + verb?</p><div class="example">Does she read books? 📚</div></div>
+ <div class="tip">💡 <b data-en="Remember!" data-ar="تذكّر!">Remember!</b> <span data-en="With he, she, it: add -s or -es in positive sentences. After does / doesn't, use the base verb!" data-ar="مع he و she و it نضيف s أو es في الجملة المثبتة. وبعد does أو doesn't نستخدم الفعل بصيغته الأصلية!">With he, she, it: add -s or -es in positive sentences. After does / doesn't, use the base verb!</span></div>
+ <button class="primary wide" onclick="startQuiz('choose')" data-en="I'm ready to play! 🎮" data-ar="أنا مستعد للعب! 🎮">I'm ready to play! 🎮</button>
+</section>
+<section id="game" class="screen">
+ <button class="back" onclick="showScreen('home')">✕ <span data-en="Exit game" data-ar="إنهاء اللعبة">Exit game</span></button>
+ <div class="game-top"><span id="levelName">🎯 Pick the Answer</span><span>⭐ <b id="gameScore">0</b></span></div>
+ <div class="progress"><div id="progressBar"></div></div><div class="question-count" id="questionCount">Question 1 / 5</div>
+ <div class="question-card"><div class="mascot" id="mascot">🦊</div><h2 id="questionText">She ___ to school every day.</h2><p id="questionHint"></p></div>
+ <div id="answers" class="answers"></div>
+ <div id="feedback" class="feedback" aria-live="polite"></div>
+ <button id="nextBtn" class="primary wide" disabled onclick="nextQuestion()">Next question →</button>
+</section>
+<section id="result" class="screen">
+ <div class="result-hero"><div class="trophy">🏆</div><h1 data-en="Amazing Work!" data-ar="عمل رائع!">Amazing Work!</h1><p data-en="You finished your adventure!" data-ar="لقد أنهيت مغامرتك!">You finished your adventure!</p></div>
+ <div class="result-score"><strong id="finalScore">0/5</strong><span data-en="Correct answers" data-ar="إجابات صحيحة">Correct answers</span><div id="starsResult" class="stars">⭐⭐⭐</div></div>
+ <p id="resultMessage" class="result-message"></p>
+ <button class="primary wide" onclick="showScreen('home')" data-en="Back to missions" data-ar="العودة إلى المهام">Back to missions</button>
+ <button class="secondary wide" onclick="startQuiz(currentMode)" data-en="Play again ↻" data-ar="العب مرة أخرى ↻">Play again ↻</button>
+ <div class="teacher-sign">👩‍🏫 Teacher Salam Alsahouri · Grade 4</div>
+</section>
+</main><footer>Made for young learners 💜 <span>Present Simple Adventure</span></footer>
+<script src="app.js"></script>
+</body></html>
